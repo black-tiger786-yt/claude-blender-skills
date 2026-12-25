@@ -1,0 +1,11 @@
+{
+  "name": "claude-blender-skills",
+  "owner": { "name": "black-tiger786-yt" },
+  "plugins": [
+    {
+      "name": "blender-skills",
+      "source": "./",
+      "description": "Claude Skills for Blender scene building, animation and low-VRAM rendering"
+    }
+  ]
+}
