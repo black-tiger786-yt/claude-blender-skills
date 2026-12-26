@@ -34,7 +34,7 @@ Replace `black-tiger786-yt` with the GitHub account that hosts this repository.
 Run these inside Claude Code:
 
 ```text
-/plugin marketplace add YOUR_USERNAME/claude-blender-skills
+/plugin marketplace add black-tiger786-yt/claude-blender-skills
 /plugin install blender-skills@claude-blender-skills
 ```
 
@@ -45,7 +45,7 @@ Plugin skills are namespaced, for example `/blender-skills:blender-animation`.
 macOS and Linux:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-blender-skills.git
+git clone https://github.com/black-tiger786-yt/claude-blender-skills.git
 mkdir -p ~/.claude/skills
 cp -r claude-blender-skills/skills/* ~/.claude/skills/
 ```
@@ -53,7 +53,7 @@ cp -r claude-blender-skills/skills/* ~/.claude/skills/
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/claude-blender-skills.git
+git clone https://github.com/black-tiger786-yt/claude-blender-skills.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills"
 Copy-Item -Recurse -Force claude-blender-skills\skills\* "$HOME\.claude\skills\"
 ```
